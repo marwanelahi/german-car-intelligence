@@ -17,3 +17,13 @@ The models must be built locally before the app can run.
 
 ## Status
 In progress. Planned next: screenshots, model card, Docker and automated testing.
+
+## Results
+Original Random Forest on test data: R2 0.913, median error 8.9%, mean absolute error EUR 3,186.
+
+| Validation data | Large model | Compact model (used by the app) |
+|---|---|---|
+| Size | 703 MB | 64 MB |
+| R2 | 0.923 | 0.920 |
+| Median error | 8.9% | 9.0% |
+| Mean absolute error | EUR 3,259 | EUR 3,308 |

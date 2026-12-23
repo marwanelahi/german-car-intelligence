@@ -1,0 +1,7 @@
+model,MAE_eur,RMSE_eur,MdAPE_pct,within_10pct,within_20pct,R2
+Baseline: global median,14388.0,30239.0,42.5,11.7,23.8,-0.043
+Baseline: median of same model,8450.0,15594.0,27.3,20.3,38.3,0.723
+Baseline: median of same model and year,4365.0,10698.0,12.9,40.5,67.1,0.869
+Ridge (linear),4977.0,12187.0,14.2,37.2,64.8,0.831
+Random Forest,3259.0,8242.0,8.9,54.5,79.3,0.923
+HistGradientBoosting,3336.0,8278.0,9.3,52.9,79.6,0.922

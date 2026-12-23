@@ -1,0 +1,24 @@
+.venv/
+data/
+models/
+__pycache__/
+*.pyc
+
+# Backups and private working notes
+*.backup
+*.backup2
+*.backup3
+*.failed_patch_backup
+*.pre_baseline_fix
+PROJECT_HANDOFF.md
+
+# Logs, caches and secrets
+*.log
+reports/*_log.txt
+.pytest_cache/
+.env
+.env.*
+
+# Model files (never commit these)
+*.joblib
+*.pkl

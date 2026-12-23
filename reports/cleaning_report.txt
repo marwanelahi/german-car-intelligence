@@ -1,0 +1,13 @@
+Rows at start: 251079
+Broken rows: text in year, price or power: 199
+Broken rows: number in fuel type: 0
+Power in PS filled from kW (rows changed, not removed): 0
+No engine power: 128
+No mileage: 60
+Year outside (1995, 2023): 0
+Price outside (500, 500000): 228
+Power outside (30, 1000) PS: 55
+Mileage outside (0, 500000): 131
+Exact duplicate rows: 6540
+Near-duplicates (same car data, different text): 1174
+Rows at end: 242564 (96.6% kept)

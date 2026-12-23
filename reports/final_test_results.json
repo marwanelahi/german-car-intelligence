@@ -1,0 +1,41 @@
+{
+  "best_model": "Random Forest",
+  "test": [
+    {
+      "model": "TEST: Random Forest",
+      "MAE_eur": 3186.0,
+      "RMSE_eur": 8462.0,
+      "MdAPE_pct": 8.9,
+      "within_10pct": 54.7,
+      "within_20pct": 79.1,
+      "R2": 0.913
+    },
+    {
+      "model": "TEST: Baseline: global median",
+      "MAE_eur": 14073.0,
+      "RMSE_eur": 29342.0,
+      "MdAPE_pct": 41.9,
+      "within_10pct": 12.2,
+      "within_20pct": 24.2,
+      "R2": -0.041
+    },
+    {
+      "model": "TEST: Baseline: median of same model",
+      "MAE_eur": 8263.0,
+      "RMSE_eur": 14975.0,
+      "MdAPE_pct": 27.0,
+      "within_10pct": 20.4,
+      "within_20pct": 38.6,
+      "R2": 0.729
+    },
+    {
+      "model": "TEST: Baseline: median of same model and year",
+      "MAE_eur": 4337.0,
+      "RMSE_eur": 10392.0,
+      "MdAPE_pct": 13.1,
+      "within_10pct": 40.2,
+      "within_20pct": 66.6,
+      "R2": 0.869
+    }
+  ]
+}

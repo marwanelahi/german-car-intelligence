@@ -1,0 +1,9 @@
+# Only what the API image needs
+*
+!requirements.txt
+!src/
+!api/
+**/__pycache__/
+**/*.backup*
+**/*.pre_baseline_fix
+**/*.failed_patch_backup

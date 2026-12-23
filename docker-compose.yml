@@ -1,0 +1,19 @@
+# Runs the API and the website together: docker compose up --build
+# Then open http://localhost:8080
+name: german-car-intelligence
+
+services:
+  api:
+    build: .
+    volumes:
+      - ./models:/app/models:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  web:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      api:
+        condition: service_healthy
